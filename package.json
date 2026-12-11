@@ -10,6 +10,7 @@
     "node": ">=22"
   },
   "scripts": {
+    "prepare": "bash scripts/install-hooks.sh || true",
     "build": "run-s build:\\*",
     "build:core": "pnpm -C packages/core build",
     "build:graphql": "pnpm -C packages/graphql build",
